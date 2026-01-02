@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <h1>Hospital Appointment System</h1>
+            <div class="tabs">
+                <button class="tab-button" onclick="openTab('home')">Home</button>
+                <button class="tab-button" onclick="openTab('doctors')">Doctors</button>
+                <button class="tab-button" onclick="openTab('appointments')">Appointments</button>
+                <button class="tab-button" onclick="openTab('history')">Appointment History</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section with Hero Image and Call to Action -->
+        <section id="home" class="section tab-content">
+            <div class="hero-section">
+                <div class="hero-text">
+                    <h2>Your Health, Our Priority</h2>
+                    <p>Book your doctor’s appointment quickly and easily, whenever you need it.</p>
+                    <button onclick="openTab('appointments')">Book an Appointment</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section id="doctors" class="section tab-content">
+            <h2>Available Doctors</h2>
+            <div id="doctor-list" class="doctor-list">
+                <!-- Doctors will be dynamically added here -->
+            </div>
+        </section>
+
+        <!-- Appointment Booking Section -->
+        <section id="appointments" class="section tab-content">
+            <h2>Book an Appointment</h2>
+            <form id="appointment-form">
+                <label for="doctor">Choose a Doctor:</label>
+                <select id="doctor" name="doctor">
+                    <!-- Doctors will be dynamically added here -->
+                </select>
+                <br>
+                <label for="date">Choose Date:</label>
+                <input type="date" id="date" name="date">
+                <br>
+                <label for="time">Choose Time:</label>
+                <select id="time" name="time">
+                    <!-- Time slots will be dynamically populated -->
+                </select>
+                <br>
+                <button type="submit">Book Appointment</button>
+            </form>
+        </section>
+
+        <!-- Appointment History Section -->
+        <section id="history" class="section tab-content">
+            <h2>Your Appointments</h2>
+            <div id="history-list">
+                <!-- User's past appointments will be displayed here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Appointment System | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
